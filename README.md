@@ -1,20 +1,26 @@
-# Phishing Website Detection – Milestone 1
+# Phishing Website Detection – Milestone 2
 
-This project focuses on building a clean and structured dataset for phishing website detection using lexical and structural URL-based features.
+This project builds a machine learning pipeline to detect phishing websites using lexical and structural URL-based features.
 
-## Completed Tasks
-- Dataset collection from multiple trusted sources
+## Milestone 1
+- Dataset collection from multiple sources
 - Data cleaning and normalization
 - URL-based feature extraction
 - Stratified train/validation/test split
 
-## Feature Scope
-Lexical URL features were used to enable lightweight and real-time phishing detection.  
-DNS, SSL, and WHOIS-based features were considered but excluded from execution due to network dependency and scalability concerns.
+## Milestone 2
+- Trained multiple ML models (Logistic Regression, Random Forest, Gradient Boosting)
+- Evaluated models using Accuracy, Precision, Recall, F1-score, Confusion Matrix
+- Performed hyperparameter tuning using RandomizedSearchCV
+- Selected and saved the best-performing model
 
-## Tools
+## Feature Scope
+The project uses lightweight URL-based features for fast and scalable phishing detection.  
+DNS and SSL-based features were considered but excluded due to network dependency and computational overhead.
+
+## Technologies Used
 - Python
-- Pandas
 - Scikit-learn
 
-Milestone 1 complete.
+## Status
+Milestone 2 complete.
